@@ -1,0 +1,94 @@
+* {
+
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+.container {
+    padding: 60px;
+}
+
+.section-one {
+    background-color: black;
+    color: white;
+    padding: 10px;
+}
+
+.section-one__contact {
+
+    background-color: orangered;
+    color: white;
+    padding: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    display: inline-block;
+    margin-top: 10px;
+}
+
+.section-one__heading {
+    font-size: 40px;
+}
+
+.section-one__role {
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+.section-two,
+.section-three,
+.section-four,
+.section-five,
+.section-six {
+    margin-top: 20px;
+}
+
+.section-two__description,
+.section-three__description,
+.section-four__description,
+.section-five__description,
+.section-six__description {
+    margin-top: 20px;
+}
+
+.section-six {
+    background-color: black;
+    color: white;
+    padding: 20px;
+}
+
+.section-six a {
+    color: skyblue;
+}
+
+.section-three li,
+.section-four li {
+    list-style: none;
+}
+
+.section-three {
+    background-color: rgb(89, 25, 238);
+    color: black;
+    padding: 20px;
+    display: inline-block;
+    height: 200px;
+    border-radius: 10px;
+    vertical-align: top;
+
+}
+
+.section-four {
+    background-color: orangered;
+    color: black;
+    padding: 20px;
+    display: inline-block;
+    height: 200px;
+    border-radius: 10px;
+    vertical-align: top;
+
+}
